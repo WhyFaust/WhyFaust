@@ -1822,14 +1822,14 @@
         "level": 1
       },
       {
-        "count": 18,
+        "count": 19,
         "date": "2026-12-09",
-        "level": 2
+        "level": 3
       }
     ],
     "end": "2026-12-09",
     "start": "2025-12-10",
-    "total": 368
+    "total": 369
   },
   "languages": [
     {
@@ -1881,6 +1881,15 @@
   },
   "projects": [
     {
+      "description": "Faust stack — личный плагин Codex с инженерными навыками",
+      "forks": 0,
+      "language": "HTML",
+      "name": "fstack",
+      "pushed_at": "2026-12-09T10:48:01Z",
+      "stars": 2,
+      "url": "https://github.com/WhyFaust/fstack"
+    },
+    {
       "description": "Локальная память агентов на Rust: Obsidian, надёжная запись и гибридный поиск",
       "forks": 0,
       "language": "Rust",
@@ -1888,15 +1897,6 @@
       "pushed_at": "2026-12-09T09:46:17Z",
       "stars": 0,
       "url": "https://github.com/WhyFaust/fmem"
-    },
-    {
-      "description": "Faust stack — личный плагин Codex с инженерными навыками",
-      "forks": 0,
-      "language": "HTML",
-      "name": "fstack",
-      "pushed_at": "2026-12-09T08:16:11Z",
-      "stars": 2,
-      "url": "https://github.com/WhyFaust/fstack"
     },
     {
       "description": "",
@@ -1922,5 +1922,5 @@
     "total_forks": 4,
     "total_stars": 21
   },
-  "updated_at": "2026-12-09T09:59:13Z"
+  "updated_at": "2026-12-09T10:52:01Z"
 }
